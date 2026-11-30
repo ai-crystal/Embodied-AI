@@ -6,7 +6,7 @@
 
 附录：A 术语表、B 延伸阅读（39 篇，每篇一句读它的理由）。
 
-共 18 章 · 156 页
+共 18 章 · 201 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Embodied-AI/output/v1-intro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

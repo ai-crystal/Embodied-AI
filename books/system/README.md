@@ -6,7 +6,7 @@
 
 附录：A 数学与工具速查、B 术语中英对照、C 参考文献、D 工具链速查。
 
-共 21 章 · 205 页
+共 21 章 · 282 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Embodied-AI/output/v2-system.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
