@@ -23,15 +23,15 @@
 $$
 \mathbf{R}_x(\alpha)=
 \begin{bmatrix}
-1&0&0\\
-0&\cos\alpha&-\sin\alpha\\
+1&0&0\cr 
+0&\cos\alpha&-\sin\alpha\cr 
 0&\sin\alpha&\cos\alpha
 \end{bmatrix},
 \quad
 \mathbf{R}_z(\gamma)=
 \begin{bmatrix}
-\cos\gamma&-\sin\gamma&0\\
-\sin\gamma&\cos\gamma&0\\
+\cos\gamma&-\sin\gamma&0\cr 
+\sin\gamma&\cos\gamma&0\cr 
 0&0&1
 \end{bmatrix}.
 $$
@@ -47,8 +47,8 @@ $\mathbf{R}_y(\beta)$ 同理，只是把 $\cos\beta$ 放在 $(1,1)$ 与 $(3,3)$ 
 $$
 \mathbf{R}=
 \begin{bmatrix}
-1-2(y^2+z^2)&2(xy-wz)&2(xz+wy)\\
-2(xy+wz)&1-2(x^2+z^2)&2(yz-wx)\\
+1-2(y^2+z^2)&2(xy-wz)&2(xz+wy)\cr 
+2(xy+wz)&1-2(x^2+z^2)&2(yz-wx)\cr 
 2(xz-wy)&2(yz+wx)&1-2(x^2+y^2)
 \end{bmatrix}.
 $$
@@ -58,13 +58,13 @@ $$
 把旋转和平移打包成 $4\times4$ 矩阵
 
 $$
-\mathbf{T}=\begin{bmatrix}\mathbf{R}&\mathbf{t}\\ \mathbf{0}^\top&1\end{bmatrix},
+\mathbf{T}=\begin{bmatrix}\mathbf{R}&\mathbf{t}\cr \mathbf{0}^\top&1\end{bmatrix},
 $$
 
 它的作用是把点 $\mathbf{p}$ 变成 $\mathbf{R}\mathbf{p}+\mathbf{t}$。写成齐次坐标后，坐标系串联就是矩阵连乘，$\mathbf{T}_{ac}=\mathbf{T}_{ab}\mathbf{T}_{bc}$ 表示从 $c$ 系到 $a$ 系的变换等于先到 $b$ 系再到 $a$ 系。求逆有闭式解
 
 $$
-\mathbf{T}^{-1}=\begin{bmatrix}\mathbf{R}^\top&-\mathbf{R}^\top\mathbf{t}\\ \mathbf{0}^\top&1\end{bmatrix},
+\mathbf{T}^{-1}=\begin{bmatrix}\mathbf{R}^\top&-\mathbf{R}^\top\mathbf{t}\cr \mathbf{0}^\top&1\end{bmatrix},
 $$
 
 不必调用通用矩阵求逆。书里所有坐标链条都用这个记号，第 2 章与第 4 章的图 2-4、图 4-2 画的就是它。
@@ -105,13 +105,13 @@ $\mathbf{H}$ 半正定时有唯一全局最优。全身控制（第 16 章）把
 **ADD**（Average Distance of model points）衡量位姿误差
 
 $$
-\mathrm{ADD}=\frac{1}{m}\sum_{i=1}^{m}\big\|(\mathbf{R}\mathbf{x}_i+\mathbf{t})-(\mathbf{R}'\mathbf{x}_i+\mathbf{t}')\big\|_2,
+\mathrm{ADD}=\frac{1}{m}\sum_{i=1}^{m}\big\Vert{}(\mathbf{R}\mathbf{x}_i+\mathbf{t})-(\mathbf{R}'\mathbf{x}_i+\mathbf{t}')\big\Vert{}_2,
 $$
 
 $\mathbf{x}_i$ 是模型上的采样点，$\mathbf{R},\mathbf{t}$ 是预测位姿，带撇的是真值。对称物体要换成 ADD-S，把对应关系改成最近点
 
 $$
-\mathrm{ADD\text{-}S}=\frac{1}{m}\sum_{i=1}^{m}\min_{j}\big\|(\mathbf{R}\mathbf{x}_i+\mathbf{t})-(\mathbf{R}'\mathbf{x}_j+\mathbf{t}')\big\|_2 .
+\mathrm{ADD\text{-}S}=\frac{1}{m}\sum_{i=1}^{m}\min_{j}\big\Vert{}(\mathbf{R}\mathbf{x}_i+\mathbf{t})-(\mathbf{R}'\mathbf{x}_j+\mathbf{t}')\big\Vert{}_2 .
 $$
 
 **位姿误差的分解**习惯写成平移误差（米或毫米）与旋转误差（度）两个数，因为它们的来源和影响不同：平移误差决定抓不抓得到，旋转误差决定夹爪姿态对不对。
